@@ -42,9 +42,9 @@
     "sea": "node scripts/sea.mjs"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "esbuild": "0.28.2",
-    "katex": "0.19.1",
+    "katex": "0.19.4",
     "rshow-shared": "*",
     "typescript": "^5.9.3"
   }
